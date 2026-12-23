@@ -18,7 +18,6 @@ if (typeof window !== 'undefined') {
 const HERO_LINES = ['Know if your', 'last deploy', 'made it worse']
 
 const GITHUB_HREF = '/login?redirect=%2Fapp'
-const SOURCE_HREF = 'https://github.com/PulithThewmika/kubex'
 
 type Cta = { href: string; label: string }
 
@@ -206,12 +205,11 @@ function Hero({ cta }: { cta: Cta }) {
               </span>
             </a>
             <a
-              href={SOURCE_HREF}
-              target="_blank"
-              rel="noreferrer"
+              href="#manifesto"
+              onClick={anchorScroll}
               className="border-2 border-text px-5 py-2.5 font-display text-lg uppercase tracking-wide text-text transition-all duration-300 hover:border-accent hover:text-accent active:scale-[0.98] motion-reduce:transform-none"
             >
-              Source
+              Explore
             </a>
           </div>
         </div>
@@ -238,7 +236,7 @@ function Hero({ cta }: { cta: Cta }) {
 
 function Manifesto() {
   return (
-    <section className="bg-background px-4 py-20 sm:px-6 sm:py-28">
+    <section id="manifesto" className="bg-background px-4 py-20 sm:px-6 sm:py-28">
       <div className="mx-auto max-w-5xl text-center">
         <Reveal>
           <p className="font-display text-4xl uppercase leading-[0.95] text-text sm:text-6xl lg:text-7xl">
